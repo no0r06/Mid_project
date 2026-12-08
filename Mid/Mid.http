@@ -1,0 +1,11 @@
+@Mid_HostAddress = http://localhost:5298
+
+GET {{Mid_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Mid_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

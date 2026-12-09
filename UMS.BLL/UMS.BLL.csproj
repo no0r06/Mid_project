@@ -19,11 +19,4 @@
     <ProjectReference Include="..\UMS.DAL\UMS.DAL.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Dto\" />
-    <Folder Include="Mapping\" />
-    <Folder Include="ApiResults\" />
-    <Folder Include="Services\" />
-  </ItemGroup>
-
 </Project>

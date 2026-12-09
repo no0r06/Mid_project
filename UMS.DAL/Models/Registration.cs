@@ -15,5 +15,7 @@ namespace UMS.DAL.Models
         public Student Student { get; set; }
         public Course Course { get; set; }
         public Semester Semester { get; set; }
+        public RegistrationStatus Status { get; set; }
+    = RegistrationStatus.Active;
     }
 }

@@ -1,3 +1,5 @@
 <Solution>
   <Project Path="Mid/Mid.csproj" />
+  <Project Path="UMS.BLL/UMS.BLL.csproj" Id="78a3c84b-5d7f-4fa4-9a2a-e136f5abcbfb" />
+  <Project Path="UMS.DAL/UMS.DAL.csproj" Id="1a2fc94d-a91f-4198-bd78-1846db4d174d" />
 </Solution>
